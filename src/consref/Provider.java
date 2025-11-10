@@ -1,0 +1,6 @@
+package consref;
+@FunctionalInterface
+public interface Provider {
+
+    public Student getStudent();
+}
